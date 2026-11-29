@@ -1,38 +1,38 @@
-5 SHORT IDEAS - 2026-11-28
+5 Short ideas for today (Explained.)
 
-1. [TOPICAL] The Robot That Can Beat Any Chess Master Can't Fold Your Laundry
-Paradox: A computer beat the world chess champion in 1997. In 2026, robots still struggle with socks.
-Tension: Chess has about 10^120 possible games. A towel has no rules. A sock changes shape every time you touch it.
-Pivot: You see, "easy" for humans took evolution a billion years to master. Chess took us a few centuries (Moravec's paradox).
-Twist: The skills you think are simple are the most complex thing your brain does, so a humanoid cleaning your flat is the real miracle.
-Virality: 4.4/5 (strongest: hook + relatable + timely with humanoid-robot buzz)
+1. [TOPICAL] The Coldest Place Humans Ever Made Is in Orbit
+Paradox: The coldest thing ever made is floating above your head, not in a freezer.
+Tension: Atoms chilled to a fraction above absolute zero; reportedly a record, set on China's Tiangong station; colder than deep space.
+Pivot: You see, in free fall atoms never get dragged down, so they can be held and slowed far longer.
+Twist: Space is warmer than the experiment inside it.
+Virality: 4.3/5 (strongest: absurd superlative hook)
 
-2. [INDIA/ASIA] The Country Where a Tea Seller Beats Banks at Payments
-Paradox: A man selling chai on a pavement runs a payment network more advanced than most banks.
-Tension: Just a paper QR sticker. No card machine. No fee. Settled in seconds.
-Pivot: You see, India built UPI as a public, open system, so any app could plug in, and it reportedly handles around half of the world's real-time payments.
-Twist: Countries with the richest banks are now copying a system designed for the poorest street vendor.
-Virality: 4.3/5 (strongest: shareability + surprising global flip)
+2. [TOPICAL] The Exam Where Cheating With AI Was the Smart Move
+Paradox: Thousands used AI to cheat, and the AI is why the test is broken.
+Tension: A reported AI cheating scandal in a South Korean national tax exam; the test measures what AI does best; the cheaters knew the rules.
+Pivot: You see, any exam that rewards recall is a test of memory, and machines never forget.
+Twist: The fix may be exams that let you use AI, and grade the question you ask.
+Virality: 4.2/5 (strongest: timeliness + relatability)
 
-3. Why Your Headphones Are Named After a Dead Viking King
-Paradox: Every phone on Earth carries the name of a Viking who died 1,000+ years ago.
-Tension: Bluetooth. Not a tech word. Not an acronym. The logo is a secret rune code.
-Pivot: You see, King Harald "Bluetooth" Gormsson united warring Danish tribes. Engineers wanted a name for a tech that united rival devices.
-Twist: The logo merges two of his initials in runes, and the name was only meant as a placeholder.
-Virality: 4.1/5 (strongest: curiosity gap + rewatch twist)
+3. [INDIA/ASIA] The Night a Festival Out-Smogged the Whole Planet
+Paradox: One night of light made the air the worst on Earth.
+Tension: After Diwali, India reportedly held 93 of the world's 100 most polluted cities; smoke you can see from space; yet the tradition is thousands of years old.
+Pivot: You see, winter air sits still like a lid, so smoke from every fireworks and farm fire has nowhere to go.
+Twist: The same cold lid also traps smoke in Beijing and Lahore.
+Virality: 4.1/5 (strongest: universal tradition vs consequence)
 
-4. [TOPICAL] The Moon Is Leaving, and Your Day Is Getting Longer
-Paradox: Every year, the Moon steals a bit of Earth's time.
-Tension: It drifts away about 3.8 cm a year. Days were about 19 hours long 1.4 billion years ago. No one felt it happen.
-Pivot: You see, tides act like brakes on Earth's spin, and that energy pushes the Moon outward.
-Twist: Eventually a day could be much longer, and total solar eclipses will end because the Moon will look too small.
-Virality: 4.2/5 (strongest: scale + scroll-stopping first line)
+4. [INDIA/ASIA] The Country That Landed Where No One Dared
+Paradox: A nation landed on the Moon for less than a Hollywood movie cost.
+Tension: Chandrayaan-3 reached the lunar south pole in 2023; budget around 75 million dollars; many bigger programs had crashed there.
+Pivot: You see, engineers reused designs, built in-house, and tested again and again instead of buying new.
+Twist: Frugality became the competitive edge in space.
+Virality: 4.0/5 (strongest: underdog + shareable number)
 
-5. [INDIA/ASIA] The Zero That Was Hiding in an Indian Manuscript
-Paradox: The most important number in history started as a dot.
-Tension: Without it, no computers, no phones, no money system. Greeks and Romans never had it.
-Pivot: You see, in the Bakhshali manuscript, found in a village in modern Pakistan, dots stand for placeholders, carbon dated to as early as the 3rd-4th century.
-Twist: The idea of zero as a number came from Indian mathematicians, and every screen you use runs on 0 and 1.
-Virality: 4.0/5 (strongest: universal hook + twist about modern life)
+5. [TOPICAL] Why a 35% Solar Panel Is a Huge Deal
+Paradox: Scientists celebrated a solar cell that wastes two thirds of sunlight.
+Tension: A new tandem cell reportedly hit 35.1% efficiency; most rooftop panels sit near 20%; physics caps a single layer near 33%.
+Pivot: You see, one material catches only one color of light, so they stacked two to catch more.
+Twist: Beating the limit meant admitting one layer was never enough.
+Virality: 4.0/5 (strongest: curiosity gap on the limit)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
