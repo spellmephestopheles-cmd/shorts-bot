@@ -1,38 +1,38 @@
-5 Short ideas for today (Explained.)
+EXPLAINED. - 5 SHORT IDEAS (2026-12-01)
 
-1. [TOPICAL] The Coldest Place Humans Ever Made Is in Orbit
-Paradox: The coldest thing ever made is floating above your head, not in a freezer.
-Tension: Atoms chilled to a fraction above absolute zero; reportedly a record, set on China's Tiangong station; colder than deep space.
-Pivot: You see, in free fall atoms never get dragged down, so they can be held and slowed far longer.
-Twist: Space is warmer than the experiment inside it.
-Virality: 4.3/5 (strongest: absurd superlative hook)
+1. [TOPICAL] Your Body Is Hit by 60 Billion Ghosts a Second
+Paradox: A detector built to catch dark matter just caught something else: the Sun's own ghosts.
+Tension: Tens of billions pass through your thumbnail every second; a tank of liquid xenon, deep underground, reportedly spotted them.
+Pivot: You see, fusion in the Sun's core releases neutrinos that ignore almost all matter.
+Twist: The ones you'd catch left the Sun's core about 8 minutes ago, but the energy behind them took thousands of years to leak out.
+Virality: 4.3/5 (strongest: curiosity gap, scale)
 
-2. [TOPICAL] The Exam Where Cheating With AI Was the Smart Move
-Paradox: Thousands used AI to cheat, and the AI is why the test is broken.
-Tension: A reported AI cheating scandal in a South Korean national tax exam; the test measures what AI does best; the cheaters knew the rules.
-Pivot: You see, any exam that rewards recall is a test of memory, and machines never forget.
-Twist: The fix may be exams that let you use AI, and grade the question you ask.
-Virality: 4.2/5 (strongest: timeliness + relatability)
+2. [TOPICAL] The Rose That Nature Couldn't Make
+Paradox: Roses have been bred for 5,000 years, yet a true blue one never existed.
+Tension: Roses lack the gene for blue pigment. Breeders tried for centuries. Companies sold "blue" roses that were really purple.
+Pivot: You see, scientists have now reportedly engineered roses making a blue pigment plus a helper molecule that keeps it blue.
+Twist: Blue needs the right chemistry, not just a pigment: the same molecule is red in acid and blue in alkali.
+Virality: 4.2/5 (strongest: hook, visual payoff)
 
-3. [INDIA/ASIA] The Night a Festival Out-Smogged the Whole Planet
-Paradox: One night of light made the air the worst on Earth.
-Tension: After Diwali, India reportedly held 93 of the world's 100 most polluted cities; smoke you can see from space; yet the tradition is thousands of years old.
-Pivot: You see, winter air sits still like a lid, so smoke from every fireworks and farm fire has nowhere to go.
-Twist: The same cold lid also traps smoke in Beijing and Lahore.
-Virality: 4.1/5 (strongest: universal tradition vs consequence)
+3. [INDIA/ASIA] The Stone Staircase That Beats Your Watch
+Paradox: A 300-year-old staircase in Jaipur tells time better than a wristwatch you'd buy today.
+Tension: It's 27 metres tall, made of stone and plaster. It reads time to about 2 seconds. It was built without a single gear.
+Pivot: You see, Maharaja Jai Singh II wanted a bigger sundial because bigger means more accurate.
+Twist: The shadow's edge is blurry, so the builders added a scale you read like a ruler. The error is the width of a blur.
+Virality: 4.1/5 (strongest: hook, shareability)
 
-4. [INDIA/ASIA] The Country That Landed Where No One Dared
-Paradox: A nation landed on the Moon for less than a Hollywood movie cost.
-Tension: Chandrayaan-3 reached the lunar south pole in 2023; budget around 75 million dollars; many bigger programs had crashed there.
-Pivot: You see, engineers reused designs, built in-house, and tested again and again instead of buying new.
-Twist: Frugality became the competitive edge in space.
-Virality: 4.0/5 (strongest: underdog + shareable number)
+4. [INDIA/ASIA] The Train Country Where Being 60 Seconds Late Is News
+Paradox: A train in Japan left 20 seconds early, and the company published an apology.
+Tension: Shinkansen average delay is under a minute. Staff point at signals and say "check!" Drivers' routines are timed to the second.
+Pivot: You see, the whole line runs on a time system where every minute is a promise to millions of schedules.
+Twist: The apology made global news, but passengers weren't angry. They'd just never seen it happen.
+Virality: 4.0/5 (strongest: hook, relatability)
 
-5. [TOPICAL] Why a 35% Solar Panel Is a Huge Deal
-Paradox: Scientists celebrated a solar cell that wastes two thirds of sunlight.
-Tension: A new tandem cell reportedly hit 35.1% efficiency; most rooftop panels sit near 20%; physics caps a single layer near 33%.
-Pivot: You see, one material catches only one color of light, so they stacked two to catch more.
-Twist: Beating the limit meant admitting one layer was never enough.
-Virality: 4.0/5 (strongest: curiosity gap on the limit)
+5. Why Whales Don't Get Cancer (and You Do)
+Paradox: A blue whale has 1,000x more cells than you, yet it gets cancer less often.
+Tension: More cells means more chances for a mutation. Whales live 80+ years. Math says they should be riddled with tumours.
+Pivot: You see, this is Peto's paradox, and nature solved it with extra copies of tumour-suppressing genes.
+Twist: Elephants have around 20 copies of a gene (TP53) that kills damaged cells. You have one pair.
+Virality: 4.2/5 (strongest: curiosity gap, rewatch)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
