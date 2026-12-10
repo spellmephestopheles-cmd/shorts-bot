@@ -1,38 +1,38 @@
-EXPLAINED. - 5 SHORT IDEAS (2026-12-05)
+Explained. - 5 Short ideas (2026-12-10)
 
-1. [TOPICAL] The Cheap Weapon That Can Freeze a Whole Ocean
-Paradox: A device older than your grandparents can stop a ship worth millions.
-Tension: Reports say tankers are hitting sea mines in Hormuz; one fifth of world oil passes there; insurers react before navies do.
-Pivot: You see, a mine never has to sink anything. The fear of one is the blockade.
-Twist: Clearing a minefield takes far longer than laying it, so the cheap side wins the clock.
-Virality: 4.4/5 (strongest: timeliness + hook)
+1. [TOPICAL] The Game You Play With Your Mind
+Paradox: People are beating video games without touching a controller.
+Tension: Yale researchers reportedly need under an hour of training; no surgery implied; just brain signals.
+Pivot: You see, the brain makes the same patterns whether you move or only imagine moving.
+Twist: The machine learns YOU less than you learn to talk to it.
+Virality: 4.5/5 (strongest: hook + shareability)
 
-2. [INDIA/ASIA] The Lake That Burst Out of a Mountain
-Paradox: Thousands of people vanished in a flood with no storm.
-Tension: Nepal just declared 3,915 missing people dead after a glacier flood; the water came from a lake high in the ice; it was minutes from empty to gone.
-Pivot: You see, melting glaciers form lakes held back only by loose rock and ice, like a dam made of gravel.
-Twist: Those same glaciers feed rivers that roughly two billion people drink from.
-Virality: 4.2/5 (strongest: curiosity gap + relatability)
+2. [TOPICAL] Ice Strong As Concrete
+Paradox: Researchers reportedly made plain ice as tough as concrete.
+Tension: Same frozen water as your drink; it holds weight; it could be built anywhere cold.
+Pivot: You see, ice is weak because of tiny flaws; fix the structure and it behaves like stone.
+Twist: Armies once tried ice ships (Project Habakkuk) and failed.
+Virality: 4.2/5 (strongest: curiosity gap)
 
-3. [TOPICAL] The Most Valuable Cargo on Earth Fits in a Suitcase
-Paradox: A country can ban a product that weighs less than your laptop and still can't stop it.
-Tension: A US Senate hearing is probing alleged smuggling of AI chips; one rack of chips can cost more than a house; the rules run to thousands of pages.
-Pivot: You see, chips are tiny, untraceable once resold, and the demand is bigger than any border guard.
-Twist: Chips are so tightly controlled that the real race is who controls the machines that print them.
-Virality: 4.1/5 (strongest: shareability + timeliness)
+3. [INDIA/ASIA] The Calculator Older Than Electricity
+Paradox: Millions of Asian shopkeepers beat cashiers using a wooden frame.
+Tension: Beads on rods; no battery; faster than early machines.
+Pivot: You see, the abacus turns numbers into positions your fingers can see, so math becomes motion.
+Twist: Trained kids can do sums by imagining beads, with no abacus at all.
+Virality: 4.1/5 (strongest: rewatch twist)
 
-4. [INDIA/ASIA] Why Japanese Train Drivers Point at Everything
-Paradox: The world's most advanced trains are run by people who point at empty air.
-Tension: Drivers point and shout "Signal clear!" at nothing; it looks silly; the system runs with delays measured in seconds.
-Pivot: You see, pointing and calling forces your brain to confirm a thing, not just assume it.
-Twist: A study often cited in Japan found it cut errors by up to 85 percent, and hospitals and factories worldwide now copy it.
-Virality: 4.0/5 (strongest: hook + rewatch twist)
+4. [INDIA/ASIA] The Island That Writes Its Own Calendar
+Paradox: In Bali, a year has only 210 days.
+Tension: Two calendars run together; some days are banned for work; a day of silence shuts the airport.
+Pivot: You see, Nyepi is a day when the whole island goes dark and silent, even for tourists.
+Twist: Satellite photos show Bali's lights vanish for one night.
+Virality: 4.3/5 (strongest: hook + visuals)
 
-5. Why Hot Water Can Freeze Before Cold Water
-Paradox: Boil two cups. Put one in the freezer. The hot one can win.
-Tension: Aristotle wrote about it; Tanzania's Erasto Mpemba rediscovered it as a student in 1963; no one agrees why.
-Pivot: You see, evaporation, convection and dissolved gases may all play a part.
-Twist: Some physicists say the effect is not reliably reproducible, so the real mystery is whether it happens at all.
-Virality: 4.0/5 (strongest: hook + shareable debate)
+5. The Secret Hiding in Your Passwords
+Paradox: The lock protecting the internet may have a flaw that AI found.
+Tension: Researchers reportedly used unreleased AI models to spot math weaknesses in cryptography; every bank uses it.
+Pivot: You see, encryption relies on problems that are hard, not impossible, and AI is good at patterns.
+Twist: Fixes can ship before attackers use the flaws.
+Virality: 4.0/5 (strongest: timeliness)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
