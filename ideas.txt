@@ -1,38 +1,38 @@
-Explained. - 5 Short ideas (2026-12-10)
+Explained. - 5 Short ideas for today (2026-12-15)
 
-1. [TOPICAL] The Game You Play With Your Mind
-Paradox: People are beating video games without touching a controller.
-Tension: Yale researchers reportedly need under an hour of training; no surgery implied; just brain signals.
-Pivot: You see, the brain makes the same patterns whether you move or only imagine moving.
-Twist: The machine learns YOU less than you learn to talk to it.
-Virality: 4.5/5 (strongest: hook + shareability)
+1. [TOPICAL] The Star That Refused to Die
+Paradox: A star blew itself apart and survived.
+Tension: Astronomers just spotted a white dwarf reportedly still shining after its own supernova; the blast should have erased it; it is now flung through space like a cannonball.
+Pivot: You see, some white dwarfs only ignite part of themselves, so the explosion misses the core.
+Twist: The survivor is moving fast enough to leave its galaxy, a zombie star.
+Virality: 4.5/5 (strongest: hook + twist payoff)
 
-2. [TOPICAL] Ice Strong As Concrete
-Paradox: Researchers reportedly made plain ice as tough as concrete.
-Tension: Same frozen water as your drink; it holds weight; it could be built anywhere cold.
-Pivot: You see, ice is weak because of tiny flaws; fix the structure and it behaves like stone.
-Twist: Armies once tried ice ships (Project Habakkuk) and failed.
-Virality: 4.2/5 (strongest: curiosity gap)
+2. [TOPICAL] The Cheapest Part of Your Phone Just Got Expensive
+Paradox: The tiniest chip in your phone is suddenly the hardest thing to buy.
+Tension: 2026's big tech story is a memory squeeze; AI data centers are eating the supply; phones, laptops and consoles may cost more.
+Pivot: You see, one AI server uses many times the memory of a phone, and factories take years to build.
+Twist: Your next upgrade is being priced by a chatbot you have never met.
+Virality: 4.4/5 (strongest: relatability + timeliness)
 
-3. [INDIA/ASIA] The Calculator Older Than Electricity
-Paradox: Millions of Asian shopkeepers beat cashiers using a wooden frame.
-Tension: Beads on rods; no battery; faster than early machines.
-Pivot: You see, the abacus turns numbers into positions your fingers can see, so math becomes motion.
-Twist: Trained kids can do sums by imagining beads, with no abacus at all.
-Virality: 4.1/5 (strongest: rewatch twist)
+3. [INDIA/ASIA] The Indian Village That Beat Newton by 250 Years
+Paradox: Calculus was reportedly cracked in a Kerala village before Newton was born.
+Tension: A mathematician named Madhava wrote infinite series for sine and pi around 1400; no computers; no printing press.
+Pivot: You see, Kerala astronomers needed exact angles to navigate and predict eclipses over the sea.
+Twist: Europe got the same formulas centuries later and named them after Europeans.
+Virality: 4.3/5 (strongest: curiosity gap + shareability)
 
-4. [INDIA/ASIA] The Island That Writes Its Own Calendar
-Paradox: In Bali, a year has only 210 days.
-Tension: Two calendars run together; some days are banned for work; a day of silence shuts the airport.
-Pivot: You see, Nyepi is a day when the whole island goes dark and silent, even for tourists.
-Twist: Satellite photos show Bali's lights vanish for one night.
-Virality: 4.3/5 (strongest: hook + visuals)
+4. [TOPICAL] The Supermoon You Cannot Actually See
+Paradox: The biggest Moon in years is basically the same size as always.
+Tension: This Christmas week the Moon is said to be closest since 2018; headlines scream giant; yet your eyes cannot tell.
+Pivot: You see, the Moon only grows about 14 percent at best, and your brain has no ruler in the sky.
+Twist: The Moon looks huge near the horizon every month, for free, and that one is a pure illusion.
+Virality: 4.1/5 (strongest: myth-busting + timeliness)
 
-5. The Secret Hiding in Your Passwords
-Paradox: The lock protecting the internet may have a flaw that AI found.
-Tension: Researchers reportedly used unreleased AI models to spot math weaknesses in cryptography; every bank uses it.
-Pivot: You see, encryption relies on problems that are hard, not impossible, and AI is good at patterns.
-Twist: Fixes can ship before attackers use the flaws.
-Virality: 4.0/5 (strongest: timeliness)
+5. [INDIA/ASIA] The Country That Drinks Its Own Toilet Water
+Paradox: One of the richest cities on Earth drinks sewage on purpose.
+Tension: Singapore has almost no land for reservoirs; it buys water from a neighbor; that was once a national threat.
+Pivot: You see, it built NEWater: sewage pushed through filters and UV until it is cleaner than tap.
+Twist: Most of it goes to chip factories, because dirty water ruins microchips.
+Virality: 4.4/5 (strongest: gross-out hook + universal)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
