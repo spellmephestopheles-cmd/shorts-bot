@@ -1,38 +1,38 @@
-Explained. - 5 Short ideas (2026-12-10)
+EXPLAINED. - 5 SHORT IDEAS (2026-12-18)
 
-1. [TOPICAL] The Game You Play With Your Mind
-Paradox: People are beating video games without touching a controller.
-Tension: Yale researchers reportedly need under an hour of training; no surgery implied; just brain signals.
-Pivot: You see, the brain makes the same patterns whether you move or only imagine moving.
-Twist: The machine learns YOU less than you learn to talk to it.
-Virality: 4.5/5 (strongest: hook + shareability)
+1. [TOPICAL] The Spacecraft That Steals Speed From Earth
+Paradox: A spacecraft is flying past Earth to get FASTER, and Earth pays for it.
+Tension: Europa Clipper skims about 3,200 km above us this month. No extra fuel. Earth gets slowed down, by an unmeasurable amount.
+Pivot: You see, gravity is a trade: the probe gains speed, the planet loses a sliver of motion.
+Twist: Clipper is only borrowing it. Jupiter will then pay the speed back.
+Virality: 4.4/5 (strongest: hook + timeliness)
 
-2. [TOPICAL] Ice Strong As Concrete
-Paradox: Researchers reportedly made plain ice as tough as concrete.
-Tension: Same frozen water as your drink; it holds weight; it could be built anywhere cold.
-Pivot: You see, ice is weak because of tiny flaws; fix the structure and it behaves like stone.
-Twist: Armies once tried ice ships (Project Habakkuk) and failed.
-Virality: 4.2/5 (strongest: curiosity gap)
+2. [INDIA/ASIA] The Country With Two Clocks Running at Once
+Paradox: In one country, a tea worker's clock is an hour ahead of everyone else's.
+Tension: Same country. Same sun. Two official-feeling times. Millions of people live by both.
+Pivot: You see, Assam's tea gardens set their own clock so work could start at sunrise, not wait for the capital's time.
+Twist: One nation-wide time zone covers a 3,000 km stretch, so the sun rises hours apart.
+Virality: 4.2/5 (strongest: curiosity gap + shareability)
 
-3. [INDIA/ASIA] The Calculator Older Than Electricity
-Paradox: Millions of Asian shopkeepers beat cashiers using a wooden frame.
-Tension: Beads on rods; no battery; faster than early machines.
-Pivot: You see, the abacus turns numbers into positions your fingers can see, so math becomes motion.
-Twist: Trained kids can do sums by imagining beads, with no abacus at all.
-Virality: 4.1/5 (strongest: rewatch twist)
+3. The Shortest Day Has the Earliest Sunset... Except It Doesn't
+Paradox: The shortest day of the year does NOT have the earliest sunset.
+Tension: Earliest sunset: about two weeks before. Latest sunrise: about two weeks after. The shortest day sits in between.
+Pivot: You see, noon itself drifts because Earth's orbit is tilted and slightly oval, so the clock and the sun slowly disagree.
+Twist: Your wall clock is wrong about the sun by up to 16 minutes during the year.
+Virality: 4.3/5 (strongest: timeliness + relatability)
 
-4. [INDIA/ASIA] The Island That Writes Its Own Calendar
-Paradox: In Bali, a year has only 210 days.
-Tension: Two calendars run together; some days are banned for work; a day of silence shuts the airport.
-Pivot: You see, Nyepi is a day when the whole island goes dark and silent, even for tourists.
-Twist: Satellite photos show Bali's lights vanish for one night.
-Virality: 4.3/5 (strongest: hook + visuals)
+4. Why Stores Love When You Never Use Your Gift Card
+Paradox: A store is happiest when you spend nothing at all.
+Tension: Billions of dollars of gift cards go unused. The store already has the cash. The cost to them is zero.
+Pivot: You see, accountants call this "breakage", and it is quietly counted as profit.
+Twist: The best gift you can give a store is the one nobody remembers.
+Virality: 4.1/5 (strongest: relatability + shareability)
 
-5. The Secret Hiding in Your Passwords
-Paradox: The lock protecting the internet may have a flaw that AI found.
-Tension: Researchers reportedly used unreleased AI models to spot math weaknesses in cryptography; every bank uses it.
-Pivot: You see, encryption relies on problems that are hard, not impossible, and AI is good at patterns.
-Twist: Fixes can ship before attackers use the flaws.
-Virality: 4.0/5 (strongest: timeliness)
+5. Why Mirrors Flip Left and Right, But Not Up and Down
+Paradox: A mirror flips left and right, but never up and down. Same glass. Same you.
+Tension: Hold up a book. Letters reverse. Stand on your head. Still reversed left-right, not top-bottom.
+Pivot: You see, the mirror flips FRONT to BACK. Your brain imagines walking around to face yourself and calls it a left-right flip.
+Twist: Mirrors never swap left and right at all. You do, in your head.
+Virality: 4.5/5 (strongest: first-2-second hook + rewatch twist)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
