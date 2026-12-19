@@ -1,38 +1,38 @@
-EXPLAINED. - 5 SHORT IDEAS (2026-12-18)
+EXPLAINED. - 5 SHORT IDEAS (Dec 19)
 
-1. [TOPICAL] The Spacecraft That Steals Speed From Earth
-Paradox: A spacecraft is flying past Earth to get FASTER, and Earth pays for it.
-Tension: Europa Clipper skims about 3,200 km above us this month. No extra fuel. Earth gets slowed down, by an unmeasurable amount.
-Pivot: You see, gravity is a trade: the probe gains speed, the planet loses a sliver of motion.
-Twist: Clipper is only borrowing it. Jupiter will then pay the speed back.
-Virality: 4.4/5 (strongest: hook + timeliness)
+1. [TOPICAL] The Man Who Invented Infinite Scroll Wants It Gone
+Paradox: Europe just fined TikTok 1.9 billion euros for a feature with no end.
+Tension: The scroll has no bottom. Its inventor says he regrets it. He estimated it wastes hundreds of thousands of human lifetimes every day.
+Pivot: You see, your brain gets no stopping cue when a page never ends, so quitting needs a decision every second.
+Twist: Early designers deleted the stopping point on purpose, and it worked.
+Virality: 4.6/5 (strongest: news hook + relatable guilt, shareable)
 
-2. [INDIA/ASIA] The Country With Two Clocks Running at Once
-Paradox: In one country, a tea worker's clock is an hour ahead of everyone else's.
-Tension: Same country. Same sun. Two official-feeling times. Millions of people live by both.
-Pivot: You see, Assam's tea gardens set their own clock so work could start at sunrise, not wait for the capital's time.
-Twist: One nation-wide time zone covers a 3,000 km stretch, so the sun rises hours apart.
-Virality: 4.2/5 (strongest: curiosity gap + shareability)
+2. [INDIA/ASIA] The Stone Clock Accurate to 2 Seconds
+Paradox: A 300-year-old pile of stairs tells time better than most wristwatches of its day.
+Tension: It stands 27 meters tall. No gears, no battery. Its shadow moves 1 mm every few seconds.
+Pivot: You see, a Jaipur king built it so the shadow of one giant stair could be read like a ruler.
+Twist: It is still accurate to about 2 seconds, and it is used to this day.
+Virality: 4.2/5 (strongest: weird visual + twist payoff)
 
-3. The Shortest Day Has the Earliest Sunset... Except It Doesn't
-Paradox: The shortest day of the year does NOT have the earliest sunset.
-Tension: Earliest sunset: about two weeks before. Latest sunrise: about two weeks after. The shortest day sits in between.
-Pivot: You see, noon itself drifts because Earth's orbit is tilted and slightly oval, so the clock and the sun slowly disagree.
-Twist: Your wall clock is wrong about the sun by up to 16 minutes during the year.
-Virality: 4.3/5 (strongest: timeliness + relatability)
+3. [INDIA/ASIA] The Day Everyone in South Korea Got Younger
+Paradox: In June 2023, 51 million people became 1-2 years younger overnight. Nobody had a birthday.
+Tension: A baby was born already 1 year old. Everyone aged up on January 1, not on birthdays. A kid born Dec 31 turned 2 the next day.
+Pivot: You see, Korea had three age systems at once, and it caused confusion in law, medicine and school.
+Twist: A law finally picked one, the international age. Two systems still survive for school and military.
+Virality: 4.4/5 (strongest: instant 2-second hook, wide relatability)
 
-4. Why Stores Love When You Never Use Your Gift Card
-Paradox: A store is happiest when you spend nothing at all.
-Tension: Billions of dollars of gift cards go unused. The store already has the cash. The cost to them is zero.
-Pivot: You see, accountants call this "breakage", and it is quietly counted as profit.
-Twist: The best gift you can give a store is the one nobody remembers.
-Virality: 4.1/5 (strongest: relatability + shareability)
+4. Why Your Phone Charges Fast to 80% Then Crawls
+Paradox: Your phone gets 80% in 30 minutes, but the last 20% takes as long.
+Tension: Same charger. Same cable. The speed drops on purpose, and the battery does it to itself.
+Pivot: You see, a nearly full battery is like a packed parking lot; the charger must slow down or it damages the cells.
+Twist: Your phone is rationing its own last 20% to keep it alive longer.
+Virality: 4.1/5 (strongest: daily relatability, shareable "oh!")
 
-5. Why Mirrors Flip Left and Right, But Not Up and Down
-Paradox: A mirror flips left and right, but never up and down. Same glass. Same you.
-Tension: Hold up a book. Letters reverse. Stand on your head. Still reversed left-right, not top-bottom.
-Pivot: You see, the mirror flips FRONT to BACK. Your brain imagines walking around to face yourself and calls it a left-right flip.
-Twist: Mirrors never swap left and right at all. You do, in your head.
-Virality: 4.5/5 (strongest: first-2-second hook + rewatch twist)
+5. The Tiny Hole in Your Airplane Window
+Paradox: Every airplane window has a hole drilled in it on purpose, and that hole keeps you safe.
+Tension: It is the size of a pinhead. It sits in a window thick enough to stop a flying bird. It is not a mistake.
+Pivot: You see, the cabin is pressurized, so the window has layers, and the hole lets the outer layer carry the pressure.
+Twist: The frost patch you sometimes see is that hole working.
+Virality: 4.0/5 (strongest: curiosity gap, relatable)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
