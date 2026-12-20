@@ -1,38 +1,38 @@
-EXPLAINED. - 5 SHORT IDEAS (2026-12-18)
+Explained. - 5 Short ideas for today
 
-1. [TOPICAL] The Spacecraft That Steals Speed From Earth
-Paradox: A spacecraft is flying past Earth to get FASTER, and Earth pays for it.
-Tension: Europa Clipper skims about 3,200 km above us this month. No extra fuel. Earth gets slowed down, by an unmeasurable amount.
-Pivot: You see, gravity is a trade: the probe gains speed, the planet loses a sliver of motion.
-Twist: Clipper is only borrowing it. Jupiter will then pay the speed back.
-Virality: 4.4/5 (strongest: hook + timeliness)
+1. [TOPICAL] A Fine Bigger Than Some Countries' Budgets
+Paradox: A video app reportedly just got fined 1.9 billion euros, and it will barely blink.
+Tension: Fines are capped as a percent of yearly revenue; the apps earn that much in days; regulators know it.
+Pivot: You see, the fine was never about the money, it is about forcing code changes the company can't buy its way out of.
+Twist: The real penalty is a forced redesign of the feed, which hurts more than any bill.
+Virality: 4.2/5 (strongest: money-vs-power hook)
 
-2. [INDIA/ASIA] The Country With Two Clocks Running at Once
-Paradox: In one country, a tea worker's clock is an hour ahead of everyone else's.
-Tension: Same country. Same sun. Two official-feeling times. Millions of people live by both.
-Pivot: You see, Assam's tea gardens set their own clock so work could start at sunrise, not wait for the capital's time.
-Twist: One nation-wide time zone covers a 3,000 km stretch, so the sun rises hours apart.
-Virality: 4.2/5 (strongest: curiosity gap + shareability)
+2. [INDIA/ASIA] The City That Moves a Million Lunches Without a Single App
+Paradox: Every day, dabbawalas deliver 200,000 lunch boxes in Mumbai, and almost none go wrong.
+Tension: Most can't read well. No GPS. No smartphones. Boxes change hands up to 4 times.
+Pivot: You see, each box wears a colour-and-symbol code that works like a human postal network.
+Twist: The error rate was famously studied by business schools, and it beat corporate logistics.
+Virality: 4.3/5 (strongest: low-tech beats high-tech curiosity gap)
 
-3. The Shortest Day Has the Earliest Sunset... Except It Doesn't
-Paradox: The shortest day of the year does NOT have the earliest sunset.
-Tension: Earliest sunset: about two weeks before. Latest sunrise: about two weeks after. The shortest day sits in between.
-Pivot: You see, noon itself drifts because Earth's orbit is tilted and slightly oval, so the clock and the sun slowly disagree.
-Twist: Your wall clock is wrong about the sun by up to 16 minutes during the year.
-Virality: 4.3/5 (strongest: timeliness + relatability)
+3. [TOPICAL] Why Earthquakes Hit Some Places Again and Again
+Paradox: A quake can strike a region far from any plate edge, and it still kills thousands.
+Tension: Buildings stand for centuries, then fall in 20 seconds. Same ground, same fault, same village.
+Pivot: You see, stress doesn't vanish after a quake; it moves down the fault like a slow domino.
+Twist: Scientists can't predict the day, but old village stones can show quakes from 1,000 years ago.
+Virality: 4.0/5 (strongest: timeliness and fear-meets-curiosity)
 
-4. Why Stores Love When You Never Use Your Gift Card
-Paradox: A store is happiest when you spend nothing at all.
-Tension: Billions of dollars of gift cards go unused. The store already has the cash. The cost to them is zero.
-Pivot: You see, accountants call this "breakage", and it is quietly counted as profit.
-Twist: The best gift you can give a store is the one nobody remembers.
-Virality: 4.1/5 (strongest: relatability + shareability)
+4. [INDIA/ASIA] The Language Where "Yesterday" and "Tomorrow" Are the Same Word
+Paradox: In Hindi, one word means both yesterday and tomorrow.
+Tension: Imagine booking a flight with that word. Billions of people do this daily and never get lost.
+Pivot: You see, the listener reads the verb tense, not the word; the brain fills the gap instantly.
+Twist: Many languages do this, and speakers of some don't picture time as a line at all.
+Virality: 4.4/5 (strongest: 2-second hook, shareable with friends)
 
-5. Why Mirrors Flip Left and Right, But Not Up and Down
-Paradox: A mirror flips left and right, but never up and down. Same glass. Same you.
-Tension: Hold up a book. Letters reverse. Stand on your head. Still reversed left-right, not top-bottom.
-Pivot: You see, the mirror flips FRONT to BACK. Your brain imagines walking around to face yourself and calls it a left-right flip.
-Twist: Mirrors never swap left and right at all. You do, in your head.
-Virality: 4.5/5 (strongest: first-2-second hook + rewatch twist)
+5. The Reason Your Phone Battery Hates Winter
+Paradox: Your phone says 40% battery, then dies in one second outside.
+Tension: Same charge, same phone. Indoors it lives for hours. Outdoors it vanishes in minutes.
+Pivot: You see, the cold slows the chemistry inside, so the battery can't deliver power even though it holds it.
+Twist: Warm it in your pocket and the "lost" charge comes back, like it never left.
+Virality: 4.1/5 (strongest: universal relatability, seasonal timing)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
