@@ -1,38 +1,38 @@
-EXPLAINED. - 5 SHORT IDEAS (2026-12-18)
+Today's 5 Short ideas (Explained.)
 
-1. [TOPICAL] The Spacecraft That Steals Speed From Earth
-Paradox: A spacecraft is flying past Earth to get FASTER, and Earth pays for it.
-Tension: Europa Clipper skims about 3,200 km above us this month. No extra fuel. Earth gets slowed down, by an unmeasurable amount.
-Pivot: You see, gravity is a trade: the probe gains speed, the planet loses a sliver of motion.
-Twist: Clipper is only borrowing it. Jupiter will then pay the speed back.
-Virality: 4.4/5 (strongest: hook + timeliness)
+1. [TOPICAL] The Sun Is Closest to You in Winter
+Paradox: Today is the shortest day of the year, yet Earth is nearly at its closest point to the Sun.
+Tension: Closest approach comes in early January, about 147 million km. Peak summer is 5 million km farther. Yet July is hotter.
+Pivot: You see, distance barely matters. Earth's 23.5 degree tilt decides how directly sunlight hits you.
+Twist: Because Earth speeds up near the Sun, northern winter is about 5 days shorter than summer.
+Virality: 4.5/5 (strongest: hook + timeliness, solstice is today)
 
-2. [INDIA/ASIA] The Country With Two Clocks Running at Once
-Paradox: In one country, a tea worker's clock is an hour ahead of everyone else's.
-Tension: Same country. Same sun. Two official-feeling times. Millions of people live by both.
-Pivot: You see, Assam's tea gardens set their own clock so work could start at sunrise, not wait for the capital's time.
-Twist: One nation-wide time zone covers a 3,000 km stretch, so the sun rises hours apart.
-Virality: 4.2/5 (strongest: curiosity gap + shareability)
+2. [TOPICAL] The Computer That Doesn't Exist Yet Is Already Banned
+Paradox: Governments are reportedly restricting a machine nobody has fully built.
+Tension: It needs chips colder than deep space. It could crack today's locks. Yet export rules are tightening.
+Pivot: You see, spies can steal encrypted files now and simply wait years for quantum machines to open them.
+Twist: Your private message sent today might already be sitting in someone's vault, waiting.
+Virality: 4.3/5 (strongest: curiosity gap + personal stakes)
 
-3. The Shortest Day Has the Earliest Sunset... Except It Doesn't
-Paradox: The shortest day of the year does NOT have the earliest sunset.
-Tension: Earliest sunset: about two weeks before. Latest sunrise: about two weeks after. The shortest day sits in between.
-Pivot: You see, noon itself drifts because Earth's orbit is tilted and slightly oval, so the clock and the sun slowly disagree.
-Twist: Your wall clock is wrong about the sun by up to 16 minutes during the year.
-Virality: 4.3/5 (strongest: timeliness + relatability)
+3. [INDIA/ASIA] The Boat That Flies Over Mumbai's Traffic
+Paradox: Mumbai just launched an electric water taxi that barely touches the water.
+Tension: Roads there crawl at walking speed. The sea is empty. Yet boats were never the answer, until now.
+Pivot: You see, underwater wings called hydrofoils lift the hull out of the water, cutting drag so a small battery goes far.
+Twist: Mumbai was originally seven separate islands, so the city is rediscovering the water it was built on.
+Virality: 4.2/5 (strongest: visual hook + relatable commute pain)
 
-4. Why Stores Love When You Never Use Your Gift Card
-Paradox: A store is happiest when you spend nothing at all.
-Tension: Billions of dollars of gift cards go unused. The store already has the cash. The cost to them is zero.
-Pivot: You see, accountants call this "breakage", and it is quietly counted as profit.
-Twist: The best gift you can give a store is the one nobody remembers.
-Virality: 4.1/5 (strongest: relatability + shareability)
+4. [INDIA/ASIA] The Lunch Network With No Computers
+Paradox: Every day, about 200,000 lunches cross a giant city and almost none get lost, with no apps.
+Tension: Cooks never meet the delivery men. Many workers cannot read. Each box changes hands several times.
+Pivot: You see, every box carries a code of colors and symbols that tells the next person exactly where it goes.
+Twist: Business schools have studied this system, called dabbawalas, as a model of near-perfect logistics.
+Virality: 4.1/5 (strongest: shareability + twist payoff)
 
-5. Why Mirrors Flip Left and Right, But Not Up and Down
-Paradox: A mirror flips left and right, but never up and down. Same glass. Same you.
-Tension: Hold up a book. Letters reverse. Stand on your head. Still reversed left-right, not top-bottom.
-Pivot: You see, the mirror flips FRONT to BACK. Your brain imagines walking around to face yourself and calls it a left-right flip.
-Twist: Mirrors never swap left and right at all. You do, in your head.
-Virality: 4.5/5 (strongest: first-2-second hook + rewatch twist)
+5. You Cannot Tickle Yourself, and Robots Proved Why
+Paradox: The exact same touch tickles when someone else does it, and does nothing when you do.
+Tension: Same fingers. Same skin. Same spot. Your brain still ignores it.
+Pivot: You see, your brain predicts the sensation before it happens and cancels it out.
+Twist: Scientists added a tiny delay to a robot that mimics your hand, and suddenly you can tickle yourself.
+Virality: 4.4/5 (strongest: instant relatability + rewatch twist)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
