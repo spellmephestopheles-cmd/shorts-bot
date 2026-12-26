@@ -1,38 +1,38 @@
 Explained. - 5 Short ideas for today
 
-1. [TOPICAL] The Shortest Day Has a Late Sunset
-Paradox: Today is the shortest day of the year, yet the sun already sets later.
-Tension: Earliest sunset came in early December. Latest sunrise waits until January. The shortest day sits in between.
-Pivot: You see, Earth's orbit is tilted and slightly oval, so solar noon drifts against the clock.
-Twist: Your clock is wrong about noon by up to 16 minutes, and has been all year.
-Virality: 4.4/5 (strongest: timeliness + "my phone lied to me")
+1. [TOPICAL] The Machine That Went Silent for a Month, Then Said Hello
+Paradox: Humanity's farthest object stopped talking for four weeks, and nobody could fix it by touch.
+Tension: It sits ~25 billion km away; a command takes about a day each way; its computer is 1970s tech.
+Pivot: You see, Voyager 1 is repaired by letters sent across a day-long delay, like chess by mail.
+Twist: Reportedly it resumed sending data from interstellar space, powered by a shrinking plutonium battery.
+Virality: 4.5/5 (strongest: curiosity gap + timeliness)
 
-2. [INDIA/ASIA] The Bridges India Grows From Living Roots
-Paradox: In northeast India, bridges get stronger the older they get.
-Tension: Some are reportedly 500 years old. They carry dozens of people. Nobody ever built them.
-Pivot: You see, villagers guide rubber fig roots across rivers over decades, and the roots thicken with every monsoon.
-Twist: The people planting them will never cross them. Their grandchildren will.
-Virality: 4.5/5 (strongest: universal "wait, what?" visual + twist)
+2. [INDIA/ASIA] The Lunch Delivery Network With No Computers
+Paradox: Millions of lunches get delivered in one city by people who often can't read.
+Tension: Each box passes through several hands; mistakes are reportedly about 1 in millions; no app, no GPS.
+Pivot: You see, the whole system runs on colour and symbol codes painted on lids, like a human postcode.
+Twist: Business schools studied it, and the secret was trust, not technology.
+Virality: 4.2/5 (strongest: universal hook + shareability)
 
-3. [TOPICAL] The Record Fine That Might Be a Bargain
-Paradox: The EU reportedly fined TikTok a record 1.9 billion euros, and the app may not even flinch.
-Tension: That sounds huge. Yet big platforms earn tens of billions a year. A fine is just a line in a budget.
-Pivot: You see, fines are priced against profit, so a rule only bites when breaking it costs more than following it.
-Twist: Regulators now chase the app's design itself, because money alone never changed it.
-Virality: 4.1/5 (strongest: curiosity gap + shareability)
+3. [TOPICAL] The Rocket That Lands Is Worth More Than the Fuel It Burns
+Paradox: Landing a rocket costs more than the fuel to reach orbit, and that is why it's worth it.
+Tension: Fuel is a tiny slice of launch cost; the rest is the metal you used to throw away.
+Pivot: You see, throwing away a rocket is like scrapping a jet after every flight.
+Twist: Reuse turned space from a one-shot event into a bus schedule.
+Virality: 4.0/5 (strongest: scale shock + timeliness)
 
-4. Where Spaceships Go to Die
-Paradox: The most remote place on Earth is a parking lot for spacecraft.
-Tension: It is 2,688 km from any land. Astronauts overhead are closer than people. Hundreds of craft lie beneath it.
-Pivot: You see, when a satellite or station must fall, engineers aim for Point Nemo in the Pacific so debris hits no one.
-Twist: The ISS is planned to end there too, a 400-tonne grave at the bottom of the sea.
-Virality: 4.3/5 (strongest: hook in first 2 seconds + rewatch twist)
+4. The Reason You Can't Tickle Yourself
+Paradox: The same touch is hilarious from a stranger and nothing from you.
+Tension: Your brain predicts the touch; surprise is the whole joke; people with certain conditions can do it.
+Pivot: You see, your cerebellum sends a "cancel" signal for every move you make.
+Twist: A delay of just a fraction of a second in a robot arm brings the tickle back.
+Virality: 4.1/5 (strongest: relatability + rewatch twist)
 
-5. Honey That Outlived Pharaohs
-Paradox: Food found in an Egyptian tomb was still edible.
-Tension: Jars of honey were reportedly found in tombs thousands of years old. No fridge. No preservatives. No mould.
-Pivot: You see, honey is so dry and acidic that bacteria die on contact, and bees add an enzyme that makes a little hydrogen peroxide.
-Twist: The sweetest thing in your kitchen is a quiet antiseptic.
-Virality: 4.0/5 (strongest: broad relatability + shareability)
+5. Why the Last Week of the Year Feels Like It Vanished
+Paradox: The longest year of your life feels like the shortest.
+Tension: Same 365 days; childhood summers felt endless; one week of holidays disappears in a blink.
+Pivot: You see, your brain stores time by new memories, and routine days get filed as one.
+Twist: Doing one new thing a day stretches a week, so tomorrow can be longer than today.
+Virality: 4.3/5 (strongest: timeliness + shareability)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
