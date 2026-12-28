@@ -1,38 +1,38 @@
-Explained. - 5 Short ideas for today
+5 Shorts ideas for today (Explained.)
 
-1. [TOPICAL] The Machine That Went Silent for a Month, Then Said Hello
-Paradox: Humanity's farthest object stopped talking for four weeks, and nobody could fix it by touch.
-Tension: It sits ~25 billion km away; a command takes about a day each way; its computer is 1970s tech.
-Pivot: You see, Voyager 1 is repaired by letters sent across a day-long delay, like chess by mail.
-Twist: Reportedly it resumed sending data from interstellar space, powered by a shrinking plutonium battery.
-Virality: 4.5/5 (strongest: curiosity gap + timeliness)
+1. [TOPICAL] New Year Arrives Twice as Long as a Day
+Paradox: New Year lasts 26 hours, somewhere on Earth.
+Tension: Kiribati's Line Islands (UTC+14) celebrate first. Baker Island (UTC-12) is last. Between them, 26 hours.
+Pivot: You see, in 1994 Kiribati moved the date line to one side so its islands shared one day.
+Twist: Pacific islands once skipped a whole calendar day (Samoa, 2011) to switch sides and trade with Asia.
+Virality: 4.4/5 (strongest: timeliness + curiosity gap)
 
-2. [INDIA/ASIA] The Lunch Delivery Network With No Computers
-Paradox: Millions of lunches get delivered in one city by people who often can't read.
-Tension: Each box passes through several hands; mistakes are reportedly about 1 in millions; no app, no GPS.
-Pivot: You see, the whole system runs on colour and symbol codes painted on lids, like a human postcode.
-Twist: Business schools studied it, and the secret was trust, not technology.
-Virality: 4.2/5 (strongest: universal hook + shareability)
+2. [TOPICAL] The Spacecraft That Steals Speed From Earth
+Paradox: NASA's Europa Clipper flew past Earth to go faster.
+Tension: It had no fuel to reach Jupiter directly. It swings by Earth at tens of thousands of km/h. Earth is millions of times heavier.
+Pivot: You see, a gravity assist trades momentum: the probe speeds up, Earth slows by a tiny, tiny amount.
+Twist: Every flyby makes Earth's orbit imperceptibly different. Space travel runs on borrowed speed.
+Virality: 4.2/5 (strongest: hook + shareable 'Earth slows down' twist)
 
-3. [TOPICAL] The Rocket That Lands Is Worth More Than the Fuel It Burns
-Paradox: Landing a rocket costs more than the fuel to reach orbit, and that is why it's worth it.
-Tension: Fuel is a tiny slice of launch cost; the rest is the metal you used to throw away.
-Pivot: You see, throwing away a rocket is like scrapping a jet after every flight.
-Twist: Reuse turned space from a one-shot event into a bus schedule.
-Virality: 4.0/5 (strongest: scale shock + timeliness)
+3. [INDIA/ASIA] The Stone Clock Accurate to 2 Seconds
+Paradox: A 300-year-old stone staircase tells time better than your cheap watch.
+Tension: Jaipur's Samrat Yantra is 27 m tall. Its shadow moves about a hand's width per minute. Built with no electricity.
+Pivot: You see, Maharaja Jai Singh II found astronomers' brass tools too small and inaccurate. So he went giant.
+Twist: Reportedly accurate to about 2 seconds. Bigger instrument, smaller error.
+Virality: 4.3/5 (strongest: visual hook + 'bigger is more accurate' twist)
 
-4. The Reason You Can't Tickle Yourself
-Paradox: The same touch is hilarious from a stranger and nothing from you.
-Tension: Your brain predicts the touch; surprise is the whole joke; people with certain conditions can do it.
-Pivot: You see, your cerebellum sends a "cancel" signal for every move you make.
-Twist: A delay of just a fraction of a second in a robot arm brings the tickle back.
-Virality: 4.1/5 (strongest: relatability + rewatch twist)
+4. [INDIA/ASIA] The Country That Breathes In More Than It Breathes Out
+Paradox: A nation that removes more CO2 than it produces.
+Tension: Bhutan is carbon negative. It's tiny, in the Himalayas. Its constitution requires at least 60% forest cover.
+Pivot: You see, Bhutan chose 'Gross National Happiness' over GDP, and exports hydropower instead of burning fuel.
+Twist: Its biggest export, clean electricity, is sold to India - so its forests also cut emissions abroad.
+Virality: 4.1/5 (strongest: universal 'impossible country' hook)
 
-5. Why the Last Week of the Year Feels Like It Vanished
-Paradox: The longest year of your life feels like the shortest.
-Tension: Same 365 days; childhood summers felt endless; one week of holidays disappears in a blink.
-Pivot: You see, your brain stores time by new memories, and routine days get filed as one.
-Twist: Doing one new thing a day stretches a week, so tomorrow can be longer than today.
-Virality: 4.3/5 (strongest: timeliness + shareability)
+5. Why Your Resolution Dies on January 12th
+Paradox: Millions quit their New Year resolutions within two weeks.
+Tension: Gyms fill in early January. By mid-month, it empties. The goal was never the problem.
+Pivot: You see, the brain treats a big goal as a threat, not a reward, so willpower drains before habit forms.
+Twist: Tiny two-minute versions of the habit beat huge plans - the smaller the start, the longer it lasts.
+Virality: 4.0/5 (strongest: relatability + timeliness)
 
 Reply with a number (1-5) to get the full script + the 3 best video styles.
